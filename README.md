@@ -1,4 +1,4 @@
-# VERIQ: check who you are paying, before you pay
+# VERIQ: check who you are paying, before you pay 
 
 **Team The Outliers · RAKSHAM Grand Finale, IIT Delhi (24–25 Oct 2026)**
 
